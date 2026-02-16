@@ -6,7 +6,7 @@ const BookSchema = new mongoose.Schema({
         require:true
     },
     alternateTitle:{
-        type:String,
+        type:String  ,  
         default:""
     },
     author:{
